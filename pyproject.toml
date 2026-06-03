@@ -8,10 +8,14 @@ version = "0.1.0"
 description = "Public-safe safety kit for local-first Obsidian agent workflows."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Felixdadsas" }]
 
 [project.scripts]
 galaxy-doctor = "galaxy_safety.doctor:main"
 galaxy-secret-scan = "galaxy_safety.secret_scan:main"
 galaxy-result-gate = "galaxy_safety.result_gate:main"
+
+[tool.setuptools.packages.find]
+include = ["galaxy_safety*"]
+exclude = ["templates*", "examples*"]
