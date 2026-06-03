@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+*.token
+*.credentials
+
+# Runtime / cache
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+*.log
+*.pid
+*.tmp
+*.bak
+
+# Databases and vector stores
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+chroma_db/
+data/
+
+# Private vault/content trees
+01_Raw/
+02_Wiki/
+03_Inbox/
+04_Archive/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

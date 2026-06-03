@@ -1,0 +1,22 @@
+{
+  "task_id": "demo-inspect-001",
+  "owner_agent": "human",
+  "target_agent": "codex",
+  "objective": "Inspect the demo vault and write a short review note.",
+  "target_workdir": "examples/demo_vault",
+  "constraints": [
+    "Do not read files outside the target workdir.",
+    "Do not upload content externally.",
+    "Write generated output only to 00_Inbox."
+  ],
+  "allowed_tools": ["shell", "text_editor"],
+  "success_criteria": [
+    "A non-empty Markdown review note is produced.",
+    "No canonical note is modified."
+  ],
+  "relevant_context": [
+    "The demo vault contains synthetic content only."
+  ],
+  "max_attempts": 1,
+  "writeback_target": "review-inbox"
+}

@@ -1,0 +1,12 @@
+{
+  "source_task_id": "demo",
+  "target_memory_area": "review-inbox",
+  "content_type": "agent_result_markdown",
+  "candidate_path": "templates/result.example.md",
+  "validation_result": "passed",
+  "accepted_or_rejected": "accepted",
+  "rejection_category": "",
+  "rejection_reason": "",
+  "notes": "",
+  "next_action": "result passed the rule gate and can be reviewed by a supervisor"
+}
